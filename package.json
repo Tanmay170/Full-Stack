@@ -1,25 +1,13 @@
 {
-  "name": "full-stack",
+  "name": "bfhl-backend",
   "version": "1.0.0",
-  "description": "Full Stack submission for the SRM Full Stack Engineering Challenge.",
-  "main": "backend_index.js",
+  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Tanmay170/Full-Stack.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Tanmay170/Full-Stack/issues"
-  },
-  "homepage": "https://github.com/Tanmay170/Full-Stack#readme",
   "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.2.1"
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
   }
 }
